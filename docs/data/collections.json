@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:17:30Z",
+  "updated": "2026-12-12T20:58:40Z",
   "colours": {
     "General Waste": "#4a4a4a",
     "Recycling": "#1b6ea5",
@@ -7,10 +7,6 @@
     "Garden": "#7a5230"
   },
   "collections": [
-    {
-      "date": "2026-12-11",
-      "type": "General Waste"
-    },
     {
       "date": "2026-12-14",
       "type": "Food"
